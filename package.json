@@ -1,0 +1,28 @@
+{
+  "name": "sajilo-life-web-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:headed:all": "set PW_HEADLESS=0&& set PW_WORKERS=1&& playwright test --headed --workers=1",
+    "test:ci": "set PW_HEADLESS=1&& playwright test",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install chromium",
+    "demo:assets": "node scripts/generate-demo-assets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.7.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "xlsx": "^0.18.5"
+  }
+}

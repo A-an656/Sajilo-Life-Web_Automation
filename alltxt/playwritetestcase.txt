@@ -1,0 +1,220 @@
+
+
+
+```text
+============================================================
+TC_AUTO_001 — Authentication — Login Flow
+============================================================
+
+Open Admin Login Page
+    ↓
+Enter Username
+    ↓
+Enter Password
+    ↓
+Click Login Button
+    ↓
+Validate Dashboard Visibility
+    ↓
+Validate Admin URL (/admin/)
+    ↓
+Verify Successful Login
+
+
+============================================================
+TC_AUTO_002 — Authentication — Logout Flow
+============================================================
+
+Login as Admin User
+    ↓
+Open Profile Menu
+    ↓
+Click Logout / Sign Out
+    ↓
+Execute Fallback Logout Path (if required)
+    ↓
+Validate Session Termination
+    ↓
+Verify Redirection to Login Page
+
+
+============================================================
+TC_AUTO_003 — Dashboard — Widgets & Navigation
+============================================================
+
+Login to Application
+    ↓
+Navigate to Dashboard
+    ↓
+Validate Dashboard Cards
+    ↓
+Validate Revenue / Orders / Store Widgets
+    ↓
+Open Sidebar Navigation
+    ↓
+Close Sidebar Navigation
+    ↓
+Validate Header Actions
+    ↓
+Verify Dashboard Interactions
+
+
+============================================================
+TC_AUTO_004 — Store Management — Critical Listing Flow
+============================================================
+
+Login to Application
+    ↓
+Navigate to Store Management
+    ↓
+Enter Search Criteria
+    ↓
+Click Go / Search Button
+    ↓
+Validate Listing Results
+    ↓
+Click Reset Filters
+    ↓
+Validate Reset Functionality
+    ↓
+Open First Row View
+    ↓
+Validate Store Details Page
+    ↓
+Open Add Store Form
+    ↓
+Return Back to Listing
+    ↓
+Verify Navigation Stability
+
+
+============================================================
+TC_AUTO_005 — Offer Management (Platform) — Export Flow
+============================================================
+
+Login to Application
+    ↓
+Navigate to Platform Offer Page
+    ↓
+Open Export Modal
+    ↓
+Validate Export Popup Visibility
+    ↓
+Click Cancel Action
+    ↓
+Reopen Export Modal
+    ↓
+Validate Confirm / Export Actions
+    ↓
+Validate Core List Interactions
+
+
+============================================================
+TC_AUTO_006 — Offer Management (Store) — Date Filter Flow
+============================================================
+
+Login to Application
+    ↓
+Navigate to Store Offer Page
+    ↓
+Open Export Modal
+    ↓
+Enter Start Date
+    ↓
+Enter End Date
+    ↓
+Click Go Button
+    ↓
+Validate Filtered Results
+    ↓
+Click Reset Button
+    ↓
+Validate Filter Reset Functionality
+
+
+============================================================
+TC_AUTO_007 — Admin User Management — User Groups Flow
+============================================================
+
+Login to Application
+    ↓
+Expand Admin User Management Menu
+    ↓
+Open User Groups Section
+    ↓
+Validate User Groups Table
+    ↓
+Execute Core List Actions
+    ↓
+Open First User Group
+    ↓
+Validate Group Details Page
+    ↓
+Verify Navigation Flow
+
+
+============================================================
+TC_AUTO_008 — All-in-One — Cross Module Business Flow
+============================================================
+
+Login to Application
+    ↓
+Read Dashboard Store Count
+    ↓
+Navigate to Store Management
+    ↓
+Perform Search Operation
+    ↓
+Open First Store View
+    ↓
+Open Add Store Form
+    ↓
+Return to Store Listing
+    ↓
+Navigate to Platform Offers
+    ↓
+Validate Export Modal Flow
+    ↓
+Navigate to Store Offers
+    ↓
+Validate Date Export Flow
+    ↓
+Navigate to Admin User Groups
+    ↓
+Validate User Groups Listing
+    ↓
+Return to Dashboard
+    ↓
+Revalidate Dashboard Data
+    ↓
+Verify End-to-End Business Continuity Flow
+
+
+============================================================
+FRAMEWORK EXECUTION FLOW
+============================================================
+
+Launch Browser
+    ↓
+Initialize Playwright Fixtures
+    ↓
+Load Environment Configuration
+    ↓
+Execute Spec File
+    ↓
+Initialize Page Objects
+    ↓
+Trigger Wrapped Highlighted Actions
+    ↓
+Perform UI Interactions
+    ↓
+Execute Assertions
+    ↓
+Capture Screenshots / Logs (if failure occurs)
+    ↓
+Generate HTML Reports
+    ↓
+Close Browser Session
+```
+
+

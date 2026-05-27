@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sajilo Admin — Automation Framework Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Segoe UI, system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+    .slide { min-height: 100vh; padding: 4rem 6vw; display: flex; flex-direction: column; justify-content: center; border-bottom: 4px solid #38bdf8; }
+    h1 { font-size: 2.4rem; color: #38bdf8; margin: 0 0 1rem; }
+    h2 { font-size: 1.5rem; color: #94a3b8; font-weight: 600; }
+    ul { font-size: 1.15rem; line-height: 1.7; max-width: 42rem; }
+    code { background: #1e293b; padding: 0.15rem 0.4rem; border-radius: 4px; }
+    .tag { display: inline-block; background: #334155; padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.85rem; margin-right: 0.35rem; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <h1>Sajilo E‑Commerce Admin — Test Automation</h1>
+    <h2>Playwright · TypeScript · Page Object Model · UAT</h2>
+    <ul>
+      <li><span class="tag">Stack</span> Playwright, TypeScript, module-based folders</li>
+      <li><span class="tag">Goal</span> Regression coverage aligned to admin sidebar modules</li>
+      <li><span class="tag">Demo</span> Highlighted actions for stakeholder visibility</li>
+    </ul>
+  </section>
+  <section class="slide">
+    <h1>Folder structure</h1>
+    <ul>
+      <li><code>pages/auth/</code> — Login</li>
+      <li><code>pages/dashboard/</code> — Dashboard</li>
+      <li><code>pages/admin-user-management/</code> — User groups, users</li>
+      <li><code>pages/offer-management/</code> — Platform &amp; store offers</li>
+      <li><code>pages/store-management/</code> — Stores</li>
+      <li><code>pages/shared/</code> — <code>base.page.ts</code> (highlighted helpers)</li>
+      <li><code>tests/</code> — Specs (mirrors modules)</li>
+      <li><code>fixtures/test-fixtures.ts</code> — Shared page fixtures</li>
+    </ul>
+  </section>
+  <section class="slide">
+    <h1>How to run</h1>
+    <ul>
+      <li>All tests: <code>npx playwright test</code></li>
+      <li>Single file: <code>npx playwright test tests/auth/login.spec.ts --project=chromium</code></li>
+      <li>Report: <code>npx playwright show-report</code></li>
+    </ul>
+  </section>
+  <section class="slide">
+    <h1>Traceability</h1>
+    <ul>
+      <li>Spreadsheet: <code>docs/automation-test-matrix.csv</code> (open in Excel)</li>
+      <li>Map manual TC IDs to spec files and scenarios as you grow coverage</li>
+    </ul>
+  </section>
+</body>
+</html>

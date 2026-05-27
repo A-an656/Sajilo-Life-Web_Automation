@@ -1,0 +1,103 @@
+Claude Prompt 1 - Generate Demo PPT
+===================================
+
+I need a professional PPT for tomorrow's demo of my Playwright TypeScript automation framework.
+
+Context:
+- Project: Sajilo Ecom Admin Automation
+- Framework: Playwright + TypeScript + POM
+- Highlighter implemented for actions (click/fill/hover/check/select)
+- Module-based structure:
+  auth, dashboard, admin-user-management, offer-management, store-management, shared, allinone
+- Cross-module demo flow exists in:
+  tests/allinone/allinone.spec.ts
+
+Create a PPT with:
+1. Problem statement (manual testing pain points)
+2. Why automation
+3. Framework architecture (layers)
+4. Folder structure slide
+5. Highlighter concept slide
+6. Module coverage slide
+7. All-in-one flow slide (login -> dashboard -> store mgmt -> offer mgmt -> admin user mgmt -> dashboard)
+8. Demo execution commands
+9. Results and benefits
+10. Next roadmap
+
+Design:
+- Corporate modern theme
+- Less text, more visual hierarchy
+- Use icons and arrows
+- Demo-friendly talking points in notes
+
+Output:
+- .pptx
+
+
+Claude Prompt 2 - Generate Excel Traceability
+=============================================
+
+Generate an Excel traceability workbook for my Playwright automation project.
+
+Sheet name: Automation_Matrix
+Columns:
+- TC_ID
+- Module
+- Manual_TC_Reference
+- Automation_Spec
+- Automation_Scenario
+- Preconditions
+- Priority
+- Status
+- Last_Run
+- Remarks
+
+Populate rows using these modules:
+- Authentication
+- Dashboard
+- Store Management
+- Offer Management (Platform + Store)
+- Admin User Management
+- All-in-One Cross-Module
+
+Make it presentation-ready:
+- Header styling
+- Filter enabled
+- Conditional formatting for Status
+- Freeze top row
+
+Output:
+- .xlsx file
+
+
+Claude Prompt 3 - Generate Architecture/Flow Image
+==================================================
+
+Create a high-quality architecture + workflow image for my automation framework demo.
+
+Title:
+"Sajilo Ecom Admin Automation - Framework & Business Flow"
+
+Need 2 parts in one image:
+Part A: Framework layers
+- Tests -> Fixtures -> Pages -> Utils -> Config
+
+Part B: Business flow
+- Login
+- Dashboard
+- Store Management
+- Platform Offer
+- Store Offer
+- Admin User Management
+- Back to Dashboard
+- Report/Traceability
+
+Style:
+- Enterprise professional
+- 16:9
+- Clear arrows and module boundaries
+- Suitable for PPT insertion
+
+Output:
+- PNG, 1920x1080 or higher
+

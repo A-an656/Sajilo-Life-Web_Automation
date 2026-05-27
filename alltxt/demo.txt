@@ -1,0 +1,153 @@
+Sajilo Life Ecom Admin Automation Demo Notes
+============================================
+
+1) What is this automation?
+- This is an enterprise-style Playwright + TypeScript framework for the Ecom Admin panel.
+- It automates critical regression flows module-wise using Page Object Model (POM).
+
+2) Why this automation?
+- Faster release confidence.
+- Repeatable validation of critical business flows.
+- Reduced manual effort and improved defect detection.
+
+3) Framework structure overview
+- pages/
+  - auth, dashboard, admin-user-management, offer-management, store-management, shared, allinone
+- tests/
+  - mirrors modules + allinone + utilities
+- fixtures/
+  - centralized page object initialization in test-fixtures.ts
+- utils/
+  - highlight.ts + action-helper.ts for Selenium-style action highlighting
+- constants/
+  - urls, credentials, test-data
+
+4) Highlighter use
+- Every wrapped action (click/fill/hover/check/select) flashes target element.
+- Style: red border + yellow background + transition.
+- Helps stakeholders visualize automated steps during demo.
+
+5) Demo flow you can show
+- Login
+- Dashboard validation (cards, counts)
+- Store Management search/view/add-form-open-return
+- Offer Management (Platform Offer + Store Offer export modal checks)
+- Admin User Management (User Groups table validation)
+- Return to Dashboard
+
+6) New all-in-one scenario
+- File: pages/allinone/allinone-page.ts
+- Test: tests/allinone/allinone.spec.ts
+- Purpose: single meaningful flow across multiple modules for executive demo.
+
+7) Run commands
+- Run all (headed sequential): npm run test:headed:all
+- Run all normal: npm test
+- Run only all-in-one: npx playwright test tests/allinone/allinone.spec.ts --headed --workers=1
+- Open report: npm run report
+
+8) Use cases to explain in demo
+- Business continuity across modules in one run.
+- Stability, reusability, maintainability.
+- Fast regression for critical admin actions.
+
+
+
+ALL COMMANDS 
+
+# Run All Tests
+npx playwright test --headed
+
+# Run Login Tests
+npx playwright test tests/auth/login.spec.ts --headed
+
+# Run Logout Tests
+npx playwright test tests/auth/logout.spec.ts --headed
+
+# Run Dashboard Tests
+npx playwright test tests/dashboard/dashboard.spec.ts --headed
+
+# Run User Group Roles Tests
+npx playwright test tests/admin-user-management/user-group-roles.spec.ts --headed
+
+# Run Allinone Tests
+npx playwright test tests/allinone/allinone.spec.ts --headed
+
+# Run Platform Offers Tests
+npx playwright test tests/offer-management/platform-offers.spec.ts --headed
+
+# Run Store Offers Tests
+npx playwright test tests/offer-management/store-offers.spec.ts --headed
+
+# Run Stores Tests
+npx playwright test tests/store-management/stores.spec.ts --headed
+
+# Run Utilities / Locator Inspection Tests
+npx playwright test tests/utilities/inspect-locators.spec.ts --headed
+
+# Run Specific Folder
+npx playwright test tests/offer-management --headed
+
+# Run Admin User Management Folder
+npx playwright test tests/admin-user-management --headed
+
+# Run Dashboard Folder
+npx playwright test tests/dashboard --headed
+
+# Run Store Management Folder
+npx playwright test tests/store-management --headed
+
+# Run Auth Folder
+npx playwright test tests/auth --headed
+
+# Run Allinone Folder
+npx playwright test tests/allinone --headed
+
+# Run Tests in Chrome
+npx playwright test --project=chromium --headed
+
+# Run Tests in Firefox
+npx playwright test --project=firefox --headed
+
+# Run Tests in Edge
+npx playwright test --project=msedge --headed
+
+# Run Parallel Execution
+npx playwright test --workers=4
+
+# Run Debug Mode
+npx playwright test --debug
+
+# Run UI Mode
+npx playwright test --ui
+
+# Generate and Open HTML Report
+npx playwright show-report
+
+# Open Last Generated Report
+npx playwright show-report playwright-report
+
+# Clear Previous Reports
+Remove-Item -Recurse -Force playwright-report
+Remove-Item -Recurse -Force test-results
+
+# Run with Trace
+npx playwright test --trace on
+
+# Run with Screenshot Capture
+npx playwright test --screenshot=on
+
+# Run with Video Recording
+npx playwright test --video=on
+
+# Run Single Test by Name
+npx playwright test -g "verify dashboard functionality" --headed
+
+# Run Failed Tests Only
+npx playwright test --last-failed
+
+# Install Browsers
+npx playwright install
+
+# Update Playwright
+npm install -D @playwright/test@latest

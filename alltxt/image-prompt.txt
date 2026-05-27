@@ -1,0 +1,37 @@
+Create a clean architecture workflow image for an enterprise Playwright framework.
+
+Title:
+"Sajilo Ecom Admin Automation - End-to-End Flow"
+
+Style:
+- Professional, modern, clean, dark-blue + cyan theme
+- White background with rounded boxes and arrows
+- Corporate presentation style
+
+Include these sections in flow order:
+1. Login (Auth Module)
+2. Dashboard validation (orders/revenue/store cards)
+3. Store Management (search -> view store -> open add form -> back)
+4. Offer Management
+   - Platform Offer (export modal check)
+   - Store Offer (export/date filter check)
+5. Admin User Management (User Groups table/actions)
+6. Return to Dashboard
+7. Report + Traceability Outputs (HTML Report, CSV/XLSX matrix, PPT)
+
+Add side panel "Framework Layers":
+- Tests (spec files)
+- Fixtures (test-fixtures.ts)
+- Pages (module-based POM)
+- Utils (highlighter/action-helper)
+- Config (playwright.config.ts, constants)
+
+Add a small legend:
+- Green = Passed critical checks
+- Yellow = Validation step
+- Blue = Module transition
+
+Output:
+- 16:9 presentation-friendly PNG
+- High resolution (minimum 1920x1080)
+

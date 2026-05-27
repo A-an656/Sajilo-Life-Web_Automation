@@ -1,0 +1,100 @@
+
+
+ALL COMMANDS 
+
+# Run All Tests
+npx playwright test --headed
+
+# Run Login Tests
+npx playwright test tests/auth/login.spec.ts --headed
+
+# Run Logout Tests
+npx playwright test tests/auth/logout.spec.ts --headed
+
+# Run Dashboard Tests
+npx playwright test tests/dashboard/dashboard.spec.ts --headed
+
+# Run User Group Roles Tests
+npx playwright test tests/admin-user-management/user-group-roles.spec.ts --headed
+
+# Run Allinone Tests
+npx playwright test tests/allinone/allinone.spec.ts --headed ===================================================================================
+
+# Run Platform Offers Tests
+npx playwright test tests/offer-management/platform-offers.spec.ts --headed ==============================================
+
+# Run Store Offers Tests
+npx playwright test tests/offer-management/store-offers.spec.ts --headed
+
+# Run Stores Tests
+npx playwright test tests/store-management/stores.spec.ts --headed
+
+# Run Utilities / Locator Inspection Tests
+npx playwright test tests/utilities/inspect-locators.spec.ts --headed
+
+# Run Specific Folder
+npx playwright test tests/offer-management --headed
+iu
+# Run Admin User Management Folder
+npx playwright test tests/admin-user-management --headed
+
+# Run Dashboard Folder
+npx playwright test tests/dashboard --headed
+
+# Run Store Management Folder
+npx playwright test tests/store-management --headed
+
+# Run Auth Folder
+npx playwright test tests/auth --headed
+
+# Run Allinone Folder
+npx playwright test tests/allinone --headed
+
+# Run Tests in Chrome
+npx playwright test --project=chromium --headed
+
+# Run Tests in Firefox
+npx playwright test --project=firefox --headed
+
+# Run Tests in Edge
+npx playwright test --project=msedge --headed
+
+# Run Parallel Execution
+npx playwright test --workers=4
+
+# Run Debug Mode
+npx playwright test --debug
+
+# Run UI Mode
+npx playwright test --ui
+
+# Generate and Open HTML Report
+npx playwright show-report
+
+# Open Last Generated Report
+npx playwright show-report playwright-report
+
+# Clear Previous Reports
+Remove-Item -Recurse -Force playwright-report
+Remove-Item -Recurse -Force test-results
+
+# Run with Trace
+npx playwright test --trace on
+
+# Run with Screenshot Capture
+npx playwright test --screenshot=on
+
+# Run with Video Recording
+npx playwright test --video=on
+
+# Run Single Test by Name
+npx playwright test -g "verify dashboard functionality" --headed
+
+# Run Failed Tests Only
+npx playwright test --last-failed
+
+# Install Browsers
+npx playwright install
+
+# Update Playwright
+npm install -D @playwright/test@latest

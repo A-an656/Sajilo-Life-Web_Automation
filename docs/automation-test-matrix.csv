@@ -1,0 +1,9 @@
+TC_ID,Module,Manual_TC_Examples,Automation_Spec,Automation_Scenario,Preconditions,Priority,Notes
+AUTH-LOGIN,Authentication,,tests/auth/login.spec.ts,verify login + URL assertion,UAT admin credentials,P1,Highlighted loginAs; env ADMIN_USERNAME / ADMIN_PASSWORD
+AUTH-LOGOUT,Authentication,,tests/auth/logout.spec.ts,verify logout to login page,Logged in,P1,Uses UI if available else /admin/logout/
+DASHBOARD,Dashboard,,tests/dashboard/dashboard.spec.ts,sidebar profile orders revenue navigation,Logged in,P2,No fixed sleeps; 120s timeout for slowMo
+PLATFORM_OFFERS,Offer Management,Platform Offer sheet,tests/offer-management/platform-offers.spec.ts,export modal filters row actions,Logged in,P1,
+STORE_OFFERS,Offer Management,Store Offer sheet,tests/offer-management/store-offers.spec.ts,export CSV dates Go Reset,Logged in,P1,
+STORE_MGMT,Store Management,Store Management TCs,tests/store-management/stores.spec.ts,list export add view,Logged in,P1,
+ADMIN_GROUPS,Admin User Management,Group Management,tests/admin-user-management/user-group-roles.spec.ts,user groups list view edit,Logged in,P1,
+INSPECT,Utilities,,tests/utilities/inspect-locators.spec.ts,locator discovery,Dev,P3,
